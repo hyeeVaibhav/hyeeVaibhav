@@ -135,11 +135,18 @@ I believe the best way to learn is by **building, experimenting, and improving e
 </td>
 
 <td align="center">
+<a href="net_with_cisco_packet_tracer.pdf">
+<img src="certificates/net_with_cisco_packet_tracer.png" width="120"/>
+</a><br>
+<img src="Assets/cisco.png" height="24"/>
+</td>
+
+<td align="center">
 <a href="certificates/aws-cloud-computing-essentials.pdf">
 <img src="certificates/aws-cloud-computing-essentials.png" width="120"/>
 </a><br>
 <img src="https://skillicons.dev/icons?i=aws" height="28"/>
-</td>
+</td> 
 
 <td align="center">
 <a href="certificates/g-analytics.pdf">
