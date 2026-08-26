@@ -87,6 +87,7 @@ I believe the best way to learn is by **building, experimenting, and improving e
 ### ⚙️ Backend
 
 <img src="https://skillicons.dev/icons?i=nodejs"/>
+<img src="https://skillicons.dev/icons?i=typescript,flask" />
 
 ### 🗄️ Databases
 
