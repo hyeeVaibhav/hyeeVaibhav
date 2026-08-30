@@ -209,15 +209,13 @@ I believe the best way to grow as an engineer is through **building, solving pro
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=hyeeVaibhav&show_icons=true&hide_border=true&bg_color=00000000&title_color=21D375&icon_color=FFD200&text_color=FFFFFF"/>
-
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hyeeVaibhav&layout=compact&hide_border=true&bg_color=00000000&title_color=21D375&text_color=FFFFFF&langs_count=6"/>
+<img src="https://github-profile-trophy.vercel.app/?username=hyeeVaibhav&theme=algolia&no-frame=true&no-bg=true&margin-w=8"/>
 
 </div>
 
 <br>
 
-# 📈 GitHub Activity
+# 📈 Contribution Activity
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F7971E,25:FFD200,55:21D375,100:0B8793"/>
 
@@ -225,7 +223,7 @@ I believe the best way to grow as an engineer is through **building, solving pro
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=hyeeVaibhav&bg_color=00000000&color=21D375&line=FFD200&point=F7971E&area=true&area_color=0B8793&hide_border=true&custom_title=Vaibhav's%20GitHub%20Contribution%20Graph"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hyeeVaibhav&theme=github_dark"/>
 
 </div>
 
