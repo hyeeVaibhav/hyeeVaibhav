@@ -3,16 +3,11 @@
 <div align="center">
 
 <a href="#about-me">About</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="#tech-stack">Tech Stack</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="#certifications">Certifications</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="#github-dashboard">Dashboard</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="#featured-repository">Projects</a>
-&nbsp;&nbsp;•&nbsp;&nbsp;
-<a href="#lets-connect">Contact</a>
+  •   <a href="#tech-stack">Tech Stack</a>
+  •   <a href="#certifications">Certifications</a>
+  •   <a href="#github-dashboard">Dashboard</a>
+  •   <a href="#featured-repository">Projects</a>
+  •   <a href="#lets-connect">Contact</a>
 
 </div>
 
@@ -22,9 +17,11 @@
 
 <div align="center">
 
-<img width="92%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:F7971E,25:FFD200,55:21D375,100:0B8793&text=Vaibhav%20Singh&fontColor=ffffff&fontSize=58&fontAlignY=36&animation=twinkling&desc=AIML%20Student%20✦%20Full%20Stack%20Learner%20✦%20DevOps%20Enthusiast&descAlignY=56&descSize=20"/>
+<img width="92%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:F7971E,25:FFD200,55:21D375,100:0B8793&text=Vaibhav%20Singh&fontColor=ffffff&fontSize=58&fontAlignY=36&animation=twinkling&desc=AIML%20Student%20✦%20Agentic%20AI%20Engineer%20✦%20Full%20Stack%20Learner%20✦%20DevOps%20Enthusiast&descAlignY=56&descSize=18"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2200&pause=900&color=FFD200&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+and+Machine+Learning;Full+Stack+Developer+in+Progress;DevOps+%7C+Cloud+%7C+Machine+Learning;Building+Projects+That+Matter;Always+Learning+Every+Day"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2200&pause=900&color=FFD200&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+and+Machine+Learning;Agentic+AI+Engineer+in+Progress;Full+Stack+Developer+in+Progress;DevOps+%7C+Cloud+%7C+Machine+Learning+%7C+Agentic+AI;Building+Intelligent+Agents+and+Projects+That+Matter;Always+Learning+Every+Day"/>
+
+</div>
 
 <!--<p align="center">
 <img src="https://komarev.com/ghpvc/?username=hyeeVaibhav&style=flat-square&color=FFD200"/>
