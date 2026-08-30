@@ -205,19 +205,23 @@ I believe the best way to grow as an engineer is through **building, solving pro
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F7971E,25:FFD200,55:21D375,100:0B8793"/>
 
+<br>
+
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hyeeVaibhav&show_icons=true&hide_border=true&bg_color=00000000&title_color=21D375&icon_color=FFD200&text_color=FFFFFF"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=hyeeVaibhav&show_icons=true&hide_border=true&bg_color=00000000&title_color=21D375&icon_color=FFD200&text_color=FFFFFF"/>
 
-<img height="170" src="https://streak-stats.demolab.com/?user=hyeeVaibhav&hide_border=true&background=00000000&stroke=FFD200&ring=21D375&fire=F7971E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=21D375&sideLabels=FFD200&dates=CCCCCC"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hyeeVaibhav&layout=compact&hide_border=true&bg_color=00000000&title_color=21D375&text_color=FFFFFF&langs_count=6"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hyeeVaibhav&layout=compact&hide_border=true&bg_color=00000000&title_color=21D375&text_color=FFFFFF&langs_count=6"/>
 
 </div>
 
-# 📈 GitHub Activity Graph
+<br>
+
+# 📈 GitHub Activity
 
 <img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F7971E,25:FFD200,55:21D375,100:0B8793"/>
+
+<br>
 
 <div align="center">
 
