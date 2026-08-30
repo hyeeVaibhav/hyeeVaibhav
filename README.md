@@ -59,11 +59,11 @@
 <tr>
 <td>
 
-I'm **Vaibhav Singh**, an **Artificial Intelligence & Machine Learning** student passionate about building impactful software and continuously learning modern technologies.
+I'm **Vaibhav Singh**, an **Artificial Intelligence & Machine Learning** student with a strong interest in building impactful software and developing intelligent, scalable solutions using modern technologies.
 
-I'm currently exploring **Full Stack Development**, **DevOps**, **Machine Learning**, and **Data Structures & Algorithms**, while building projects that strengthen my engineering fundamentals.
+My areas of focus include **Agentic AI Engineering**, **Full Stack Development**, **DevOps**, **Machine Learning**, and **Data Structures & Algorithms**. I continuously strengthen my engineering expertise through hands-on projects, practical experimentation, and the application of modern development practices.
 
-I believe the best way to learn is by **building, experimenting, and improving every day.**
+I believe the best way to grow as an engineer is through **building, solving problems, and continuously improving.**
 
 </td>
 </tr>
