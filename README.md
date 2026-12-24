@@ -95,7 +95,7 @@ I believe the best way to grow as an engineer is through **building, solving pro
 
 ### 📊 Data Visualization
 
-<img src="https://skillicons.dev/icons?i=matplotlib"/>
+<img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib"/>
 
 ### ☁️ DevOps & Cloud
 
