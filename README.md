@@ -89,6 +89,14 @@ I believe the best way to grow as an engineer is through **building, solving pro
 
 <img src="https://skillicons.dev/icons?i=mysql,sqlite"/>
 
+### 🤖 AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow,pytorch,opencv"/>
+
+### 📊 Data Visualization
+
+<img src="https://skillicons.dev/icons?i=matplotlib"/>
+
 ### ☁️ DevOps & Cloud
 
 <img src="https://skillicons.dev/icons?i=git,github,aws,gcp"/>
