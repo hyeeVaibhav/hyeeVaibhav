@@ -71,47 +71,35 @@ I believe the best way to grow as an engineer is through **building, solving pro
 
 # 🎛️ Tech Stack
 
-\<img width="100%" height="3" src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=0\:F7971E,25\:FFD200,55:21D375,100:0B8793](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=0\:F7971E,25\:FFD200,55:21D375,100:0B8793)"/>
+<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F7971E,25:FFD200,55:21D375,100:0B8793"/>
 
 ### 💻 Languages
 
-\<p align="left"> \<a href="#">\<img src="[https://skillicons.dev/icons?i=c](https://skillicons.dev/icons?i=c)" width="48"/>\</a> \<a href="#">\<img src="[https://skillicons.dev/icons?i=cpp](https://skillicons.dev/icons?i=cpp)" width="48"/>\</a> \<a href="#">\<img src="[https://skillicons.dev/icons?i=java](https://skillicons.dev/icons?i=java)" width="48"/>\</a> \<a href="#">\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" width="48"/>\</a> \<a href="#">\<img src="[https://skillicons.dev/icons?i=js](https://skillicons.dev/icons?i=js)" width="48"/>\</a> \<br/> C\&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp; C++\&nbsp;\&nbsp;\&nbsp;\&nbsp;\&nbsp; Java\&nbsp;\&nbsp;\&nbsp;\&nbsp; Python\&nbsp;\&nbsp;\&nbsp; JavaScript \</p>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js"/>
 
 ### 🎨 Frontend
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)"/>
-\</p>
+<img src="https://skillicons.dev/icons?i=html,css"/>
 
 ### ⚙️ Backend
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=nodejs,flask](https://skillicons.dev/icons?i=nodejs,flask)"/>
-\</p>
+<img src="https://skillicons.dev/icons?i=nodejs,flask"/>
 
 ### 🗄️ Databases
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=mysql,sqlite](https://skillicons.dev/icons?i=mysql,sqlite)"/>
-\</p>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite"/>
 
 ### 🤖 AI & Machine Learning
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv](https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv)"/>
-\</p>
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv"/>
 
 ### 📊 Data Visualization
 
-\<p align="left">
-\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg)" width="48"/>
-\</p>
+<img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib"/>
 
 ### ☁️ DevOps & Cloud
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=git,github,aws,gcp](https://skillicons.dev/icons?i=git,github,aws,gcp)"/>
-\</p>
+<img src="https://skillicons.dev/icons?i=git,github,aws,gcp"/>
 
 
 # 🏆 Certifications
