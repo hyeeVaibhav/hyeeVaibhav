@@ -79,19 +79,19 @@ I believe the best way to grow as an engineer is through **building, solving pro
 
 ### 🎨 Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css,angular"/>
+<img src="https://skillicons.dev/icons?i=html,css"/>
 
 ### ⚙️ Backend
 
-<img src="https://skillicons.dev/icons?i=nodejs,typescript,flask"/>
+<img src="https://skillicons.dev/icons?i=nodejs,flask"/>
 
 ### 🗄️ Databases
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,redis"/>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite"/>
 
 ### ☁️ DevOps & Cloud
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,aws,gcp"/>
+<img src="https://skillicons.dev/icons?i=git,github,aws,gcp"/>
 
 # 🏆 Certifications
 
