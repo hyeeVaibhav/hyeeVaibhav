@@ -75,31 +75,51 @@ I believe the best way to grow as an engineer is through **building, solving pro
 
 ### 💻 Languages
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js"/>
+<p align="left">
+<a href="#"><img src="https://skillicons.dev/icons?i=c" width="48"/></a>
+<a href="#"><img src="https://skillicons.dev/icons?i=cpp" width="48"/></a>
+<a href="#"><img src="https://skillicons.dev/icons?i=java" width="48"/></a>
+<a href="#"><img src="https://skillicons.dev/icons?i=python" width="48"/></a>
+<a href="#"><img src="https://skillicons.dev/icons?i=js" width="48"/></a>
+<br/>
+C&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; C++&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Java&nbsp;&nbsp;&nbsp;&nbsp; Python&nbsp;&nbsp;&nbsp; JavaScript
+</p>
 
 ### 🎨 Frontend
 
+<p align="left">
 <img src="https://skillicons.dev/icons?i=html,css"/>
+</p>
 
 ### ⚙️ Backend
 
+<p align="left">
 <img src="https://skillicons.dev/icons?i=nodejs,flask"/>
+</p>
 
 ### 🗄️ Databases
 
+<p align="left">
 <img src="https://skillicons.dev/icons?i=mysql,sqlite"/>
+</p>
 
 ### 🤖 AI & Machine Learning
 
+<p align="left">
 <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv"/>
+</p>
 
 ### 📊 Data Visualization
 
-<img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib"/>
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48"/>
+</p>
 
 ### ☁️ DevOps & Cloud
 
+<p align="left">
 <img src="https://skillicons.dev/icons?i=git,github,aws,gcp"/>
+</p>
 
 # 🏆 Certifications
 
