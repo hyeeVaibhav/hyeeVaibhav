@@ -71,55 +71,61 @@ I believe the best way to grow as an engineer is through **building, solving pro
 
 # 🎛️ Tech Stack
 
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F7971E,25:FFD200,55:21D375,100:0B8793"/>
+\<img width="100%" height="3" src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=0\:F7971E,25\:FFD200,55:21D375,100:0B8793](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=0\:F7971E,25\:FFD200,55:21D375,100:0B8793)"/>
 
 ### 💻 Languages
 
-<p align="left">
-<a href="#"><img src="https://skillicons.dev/icons?i=c" width="48"/></a>
-<a href="#"><img src="https://skillicons.dev/icons?i=cpp" width="48"/></a>
-<a href="#"><img src="https://skillicons.dev/icons?i=java" width="48"/></a>
-<a href="#"><img src="https://skillicons.dev/icons?i=python" width="48"/></a>
-<a href="#"><img src="https://skillicons.dev/icons?i=js" width="48"/></a>
-<br/>
-C&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; C++&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Java&nbsp;&nbsp;&nbsp;&nbsp; Python&nbsp;&nbsp;&nbsp; JavaScript
-</p>
+\<table>
+\<tr>
+\<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=c](https://skillicons.dev/icons?i=c)" width="48"/>\<br/>C\</td>
+\<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=cpp](https://skillicons.dev/icons?i=cpp)" width="48"/>\<br/>C++\</td>
+\<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=java](https://skillicons.dev/icons?i=java)" width="48"/>\<br/>Java\</td>
+\<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" width="48"/>\<br/>Python\</td>
+\<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=js](https://skillicons.dev/icons?i=js)" width="48"/>\<br/>JavaScript\</td>
+\</tr>
+\</table>
 
 ### 🎨 Frontend
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css"/>
-</p>
+\<table>
+\<tr>
+\<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=html](https://skillicons.dev/icons?i=html)" width="48"/>\<br/>HTML\</td>
+\<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=css](https://skillicons.dev/icons?i=css)" width="48"/>\<br/>CSS\</td>
+\</tr>
+\</table>
 
 ### ⚙️ Backend
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,flask"/>
-</p>
+\<table>
+\<tr>
+\<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=nodejs](https://skillicons.dev/icons?i=nodejs)" width="48"/>\<br/>Node.js\</td>
+\<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=flask](https://skillicons.dev/icons?i=flask)" width="48"/>\<br/>Flask\</td>
+\</tr>
+\</table>
 
 ### 🗄️ Databases
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mysql,sqlite"/>
-</p>
+\<table> \<tr> \<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" width="48"/>\<br/>MySQL\</td> \<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=sqlite](https://skillicons.dev/icons?i=sqlite)" width="48"/>\<br/>SQLite\</td> \</tr> \</table>
 
 ### 🤖 AI & Machine Learning
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv"/>
-</p>
+\<table> \<tr> \<td align="center" width="110">\<img src="[https://skillicons.dev/icons?i=sklearn](https://skillicons.dev/icons?i=sklearn)" width="48"/>\<br/>Scikit-learn\</td> \<td align="center" width="110">\<img src="[https://skillicons.dev/icons?i=tensorflow](https://skillicons.dev/icons?i=tensorflow)" width="48"/>\<br/>TensorFlow\</td> \<td align="center" width="110">\<img src="[https://skillicons.dev/icons?i=pytorch](https://skillicons.dev/icons?i=pytorch)" width="48"/>\<br/>PyTorch\</td> \<td align="center" width="110">\<img src="[https://skillicons.dev/icons?i=opencv](https://skillicons.dev/icons?i=opencv)" width="48"/>\<br/>OpenCV\</td> \</tr> \</table>
 
 ### 📊 Data Visualization
 
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48"/>
-</p>
+\<table> \<tr> \<td align="center" width="110">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg)" width="48"/>\<br/>Matplotlib\</td> \</tr> \</table>
 
 ### ☁️ DevOps & Cloud
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,aws,gcp"/>
-</p>
+\<table>
+\<tr>
+\<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" width="48"/>\<br/>Git\</td>
+\<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="48"/>\<br/>GitHub\</td>
+\<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=aws](https://skillicons.dev/icons?i=aws)" width="48"/>\<br/>AWS\</td>
+\<td align="center" width="90">\<img src="[https://skillicons.dev/icons?i=gcp](https://skillicons.dev/icons?i=gcp)" width="48"/>\<br/>GCP\</td>
+\</tr>
+\</table>
+
 
 # 🏆 Certifications
 
