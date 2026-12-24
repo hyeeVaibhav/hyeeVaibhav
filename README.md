@@ -69,37 +69,46 @@ I believe the best way to grow as an engineer is through **building, solving pro
 </tr>
 </table>
 
-# 🎛️ Tech Stack
+## 🎛️ Tech Stack
 
-<img width="100%" height="3" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F7971E,25:FFD200,55:21D375,100:0B8793"/>
+\<img width="100%" height="3" src="[https://capsule-render.vercel.app/api?type=rect&height=3&color=0\:F7971E,25\:FFD200,55:21D375,100:0B8793](https://capsule-render.vercel.app/api?type=rect\&height=3\&color=0\:F7971E,25\:FFD200,55:21D375,100:0B8793)"/>
 
 ### 💻 Languages
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js"/>
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js](https://skillicons.dev/icons?i=c,cpp,java,python,js)"/>
+\</p>
 
 ### 🎨 Frontend
 
-<img src="https://skillicons.dev/icons?i=html,css"/>
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)"/>
+\</p>
 
 ### ⚙️ Backend
 
-<img src="https://skillicons.dev/icons?i=nodejs,flask"/>
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=nodejs,flask](https://skillicons.dev/icons?i=nodejs,flask)"/> \</p>
 
 ### 🗄️ Databases
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite"/>
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=mysql,sqlite](https://skillicons.dev/icons?i=mysql,sqlite)"/> \</p>
 
 ### 🤖 AI & Machine Learning
 
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow,pytorch,opencv"/>
+\<p align="left"> \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge\&logo=pytorch\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)"/> \</p>
 
 ### 📊 Data Visualization
 
-<img src="https://skillicons.dev/icons?i=matplotlib"/>
+\<p align="left">
+\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=plotly\&logoColor=white)"/>
+\</p>
 
 ### ☁️ DevOps & Cloud
 
-<img src="https://skillicons.dev/icons?i=git,github,aws,gcp"/>
+\<p align="left">
+\<img src="[https://skillicons.dev/icons?i=git,github,aws,gcp](https://skillicons.dev/icons?i=git,github,aws,gcp)"/>
+\</p>
+
 
 # 🏆 Certifications
 
